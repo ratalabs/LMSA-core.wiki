@@ -1,3 +1,3 @@
-Welcome to the PIRT_ASU wiki!
+Welcome to the <insert something here> wiki!
 
 More to come...
